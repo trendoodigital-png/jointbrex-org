@@ -1,0 +1,30 @@
+# JointBrex Product Guide
+
+> Independent, affiliate-funded information page about JointBrex, a glucosamine-based capsule dietary supplement marketed for joint flexibility. Not the manufacturer or seller. Facts checked 28 November 2026.
+
+## Key facts
+- Capsule product: two capsules per day, taken before a meal with a full glass of water according to the seller.
+- Each bottle holds 60 capsules, about a 30-day supply.
+- The seller states it contains crustacean shellfish derivatives.
+- No published clinical trial on the finished product was found; studies cited on the sales page involve ingredients not in the formula.
+- The official website names six ingredients without amounts; the bottle front is printed with "For Pain Relief From Muscle & Joint Injuries."
+- Listed ingredients: Boswellia Extract; Glucosamine Sulfate; MSM (Methylsulfonylmethane); Turmeric (Curcumin); Bromelain; Chondroitin Sulfate
+- Package prices shown: 2 Bottle $79/bottle (Shipping (calculated at checkout)), 3 Bottles $69/bottle (FREE US Shipping), 6 Bottles $49/bottle (FREE US Shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Retailer: BuyGoods
+
+## Main pages
+- [Home](https://jointbrex-org.vercel.app/): overview and product information
+- [Ingredients](https://jointbrex-org.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://jointbrex-org.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://jointbrex-org.vercel.app/#pricing): package options
+- [FAQ](https://jointbrex-org.vercel.app/#faq): 10 questions
+- [Sources](https://jointbrex-org.vercel.app/#sources): educational resources
+
+## Legal
+- [Privacy Policy](https://jointbrex-org.vercel.app/privacy-policy/)
+- [Terms of Use](https://jointbrex-org.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://jointbrex-org.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://jointbrex-org.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://jointbrex-org.vercel.app/shipping-policy/)
+- [Refund Policy](https://jointbrex-org.vercel.app/refund-policy/)
